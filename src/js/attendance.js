@@ -9,6 +9,14 @@ const Attendance = (() => {
 
     const STORAGE_KEY = "absensi_data";
 
+    // PERBAIKAN (integrasi frontend): Date.now() saja bisa kembar jika beberapa data
+    // disimpan dalam milidetik yang sama, sehingga remove(id) menghapus data lain.
+    let lastId = 0;
+    function nextId() {
+        lastId = Math.max(Date.now(), lastId + 1);
+        return lastId;
+    }
+
     // Mengambil seluruh data absensi
     function getAll() {
         return JSON.parse(
@@ -67,7 +75,7 @@ const Attendance = (() => {
 
         // Membuat data baru
         const dataBaru = {
-            id: Date.now(),
+            id: nextId(),
             nim: nim.trim(),
             nama: nama.trim(),
             kelas: kelas.trim(),
