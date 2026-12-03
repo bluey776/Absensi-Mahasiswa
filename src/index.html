@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="id"><head><title>Masuk - Absensi Mahasiswa</title><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="css/style.css"></head>
+<body class="login">
+<main class="login-wrap">
+  <section class="login-brand"><h1>Absensi Mahasiswa</h1><p>Catat kehadiran kelas dan lihat rekapnya dalam satu tempat.</p></section>
+  <form id="form-login" class="login-card" novalidate>
+    <h2>Masuk</h2>
+    <label for="username">Username</label>
+    <input id="username" autocomplete="username" required autofocus>
+    <label for="password">Kata sandi</label>
+    <input id="password" type="password" autocomplete="current-password" required>
+    <p id="pesan" class="error" role="alert" hidden></p>
+    <button class="btn" type="submit">Masuk</button>
+    <p class="hint">Akun contoh: admin / admin123</p>
+  </form>
+</main>
+<script src="js/auth.js"></script><script src="js/attendance.js"></script><script src="js/masterData.js"></script><script src="js/rekapAbsensi.js"></script><script src="js/api.js"></script><script src="js/app.js"></script><script src="js/login.js"></script>
+</body></html>

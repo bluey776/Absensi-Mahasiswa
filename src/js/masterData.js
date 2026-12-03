@@ -8,6 +8,13 @@ const MasterData = (() => {
     const MAHASISWA_KEY = "absensi_mahasiswa";
     const KELAS_KEY = "absensi_kelas";
 
+    // Make IDs unique when several records are created within the same millisecond.
+    let lastId = 0;
+    function nextId() {
+        lastId = Math.max(Date.now(), lastId + 1);
+        return lastId;
+    }
+
     // ==========================================
     // BAGIAN 1: MANAJEMEN DATA MAHASISWA
     // ==========================================
@@ -39,7 +46,7 @@ const MasterData = (() => {
         }
 
         const mahasiswaBaru = {
-            id: Date.now(),
+            id: nextId(),
             nim: nim.trim(),
             nama: nama.trim(),
             kelas: kelas.trim(),
@@ -163,7 +170,7 @@ const MasterData = (() => {
         }
 
         const kelasBaru = {
-            id: Date.now(),
+            id: nextId(),
             kodeMk: kodeMk.trim(),
             namaKelas: namaKelas.trim(),
             mataKuliah: mataKuliah.trim(),

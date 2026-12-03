@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="id"><head><title>Input absensi - Absensi Mahasiswa</title><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="css/style.css"></head>
+<body>
+<header id="nav" class="topbar"></header>
+<main class="page">
+  <h1>Input absensi</h1>
+  <form id="form-absen">
+    <div class="filters">
+      <div><label for="kelas">Kelas</label><select id="kelas"></select></div>
+      <div><label for="tanggal">Tanggal</label><input id="tanggal" type="date" required></div>
+    </div>
+    <p id="status-simpan" class="note"></p>
+    <ul id="daftar" class="daftar"></ul>
+    <div class="actions"><div id="ringkas" class="ringkas" aria-live="polite"></div><button class="btn" type="submit">Simpan absensi</button></div>
+  </form>
+</main>
+<div id="toast" class="toast" role="status"></div>
+<script src="js/auth.js"></script><script src="js/attendance.js"></script><script src="js/masterData.js"></script><script src="js/rekapAbsensi.js"></script><script src="js/api.js"></script><script src="js/app.js"></script><script src="js/input.js"></script>
+</body></html>
