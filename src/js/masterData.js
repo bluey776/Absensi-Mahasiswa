@@ -132,8 +132,10 @@ const MasterData = (() => {
     }
 
     function getMahasiswaByKelas(kelas) {
+        const target = String(kelas || "").trim().toLowerCase();
+        if (!target) return [];
         return getAllMahasiswa().filter(
-            mhs => mhs.kelas.toLowerCase() === kelas.trim().toLowerCase()
+            mhs => mhs.kelas.toLowerCase() === target
         );
     }
 
