@@ -37,8 +37,8 @@ const Attendance = (() => {
 
         // Validasi data
         if (
-            !nim || !nama || !kelas ||
-            !mataKuliah || !tanggal || !status
+            !String(nim || "").trim() || !String(nama || "").trim() || !String(kelas || "").trim() ||
+            !String(mataKuliah || "").trim() || !String(tanggal || "").trim() || !String(status || "").trim()
         ) {
             return {
                 success: false,
