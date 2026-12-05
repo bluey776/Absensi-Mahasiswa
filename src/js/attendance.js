@@ -1,4 +1,3 @@
-
 /**
  * SISTEM ABSENSI MAHASISWA
  * Backend 1 - Anggota 2
@@ -141,3 +140,7 @@ const Attendance = (() => {
     };
 
 })();
+
+if (typeof module !== 'undefined' && module.exports) {
+    module.exports = Attendance;
+}

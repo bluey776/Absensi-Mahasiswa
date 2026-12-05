@@ -220,3 +220,7 @@ const MasterData = (() => {
         removeKelas
     };
 })();
+
+if (typeof module !== 'undefined' && module.exports) {
+    module.exports = MasterData;
+}

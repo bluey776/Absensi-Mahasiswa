@@ -1,4 +1,3 @@
-
 /**
  * SISTEM ABSENSI MAHASISWA
  * Backend 1 - Anggota 2
@@ -105,3 +104,7 @@ const Auth = (() => {
         isLoggedIn
     };
 })();
+
+if (typeof module !== 'undefined' && module.exports) {
+    module.exports = Auth;
+}
