@@ -61,7 +61,7 @@ const Attendance = (() => {
         // Mencegah absensi ganda
         const sudahAda = absensi.some(item =>
             item.nim === nim.trim() &&
-            item.mataKuliah === mataKuliah &&
+            item.mataKuliah.toLowerCase() === mataKuliah.trim().toLowerCase() &&
             item.tanggal === tanggal
         );
 
